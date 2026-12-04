@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact page for personal web portfolio.">
+    <title>Contact | Luther John Niocena</title>
+</head>
+<body>
+    <header>
+        <h1>Luther John Niocena</h1>
+        <p>My Personal Web Portfolio</p>
+        <nav aria-label="Main navigation">
+            <a href="index.html">HOME</a> |
+            <a href="about.html">ABOUT</a> |
+            <a href="education.html">EDUCATION</a> |
+            <a href="skills.html">SKILLS</a> |
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section>
+            <h2>CONTACT ME</h2>
+            <p>Hello, thanks for checking out my portfolio. You can use the form below to leave a message for this project demo.</p>
+        </section>
+
+        <section>
+            <h2>OTHER LINKS</h2>
+            <p>GitHub: <a href="https://github.com/JohnGHLJN/WebTech" target="_blank" rel="noopener noreferrer">github.com/JohnGHLJN/WebTech</a></p>
+            <p>School: <a href="https://www.uc-bcf.edu.ph/" target="_blank" rel="noopener noreferrer">University of the Cordilleras</a></p>
+        </section>
+
+        <section>
+            <h2>SEND A MESSAGE</h2>
+            <p>Fill in the fields below.</p>
+            <form action="contact.html" method="get">
+                <fieldset>
+                    <legend>Contact Form</legend>
+                    <p>
+                        <label for="name">Your name:</label><br>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    </p>
+                    <p>
+                        <label for="email">Email address:</label><br>
+                        <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                    </p>
+                    <p>
+                        <label for="topic">Subject:</label><br>
+                        <select id="topic" name="topic" required>
+                            <option value="">Select a subject</option>
+                            <option value="portfolio">About the portfolio</option>
+                            <option value="school">School-related</option>
+                            <option value="other">Something else</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="message">Message:</label><br>
+                        <textarea id="message" name="message" rows="6" cols="40" placeholder="Write your message here..." required></textarea>
+                    </p>
+                    <button type="submit">Submit Message</button>
+                    <button type="reset">Clear Form</button>
+                </fieldset>
+            </form>
+            <p><em>Note: This is an HTML-only school project</em></p>
+        </section>
+    </main>
+    <footer>
+        <hr>
+        <p>&copy; 2026 Niocena, Luther John | My Personal Web Portfolio</p>
+        <p>External links: 
+            <a href="https://github.com/JohnGHLJN/WebTech" target="_blank" rel="noopener noreferrer">GitHub</a> | 
+            <a href="https://www.uc-bcf.edu.ph/" target="_blank" rel="noopener noreferrer">University of the Cordilleras</a> | 
+        </p>
+    </footer>
+</body>
+</html>
